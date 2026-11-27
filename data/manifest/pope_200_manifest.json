@@ -1,0 +1,1423 @@
+{
+ "seed": 42,
+ "n_items": 200,
+ "plan": [
+  [
+   "random",
+   34,
+   33
+  ],
+  [
+   "popular",
+   33,
+   34
+  ],
+  [
+   "adversarial",
+   33,
+   33
+  ]
+ ],
+ "items": [
+  {
+   "split": "adversarial",
+   "question_id": 4,
+   "image": "COCO_val2014_000000310196.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 13,
+   "image": "COCO_val2014_000000429109.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 47,
+   "image": "COCO_val2014_000000461331.jpg",
+   "text": "Is there a microwave in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 80,
+   "image": "COCO_val2014_000000569839.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 193,
+   "image": "COCO_val2014_000000526321.jpg",
+   "text": "Is there a laptop in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 238,
+   "image": "COCO_val2014_000000500257.jpg",
+   "text": "Is there a handbag in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 261,
+   "image": "COCO_val2014_000000485564.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 284,
+   "image": "COCO_val2014_000000329717.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 324,
+   "image": "COCO_val2014_000000538236.jpg",
+   "text": "Is there a backpack in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 352,
+   "image": "COCO_val2014_000000084447.jpg",
+   "text": "Is there a truck in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 373,
+   "image": "COCO_val2014_000000311327.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 436,
+   "image": "COCO_val2014_000000564336.jpg",
+   "text": "Is there a traffic light in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 449,
+   "image": "COCO_val2014_000000465275.jpg",
+   "text": "Is there a couch in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 457,
+   "image": "COCO_val2014_000000406403.jpg",
+   "text": "Is there a snowboard in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 460,
+   "image": "COCO_val2014_000000406403.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 469,
+   "image": "COCO_val2014_000000332625.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 627,
+   "image": "COCO_val2014_000000094944.jpg",
+   "text": "Is there a backpack in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 628,
+   "image": "COCO_val2014_000000094944.jpg",
+   "text": "Is there a handbag in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 647,
+   "image": "COCO_val2014_000000382670.jpg",
+   "text": "Is there a potted plant in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 655,
+   "image": "COCO_val2014_000000204360.jpg",
+   "text": "Is there a traffic light in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 662,
+   "image": "COCO_val2014_000000245642.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 732,
+   "image": "COCO_val2014_000000114710.jpg",
+   "text": "Is there a truck in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 816,
+   "image": "COCO_val2014_000000183757.jpg",
+   "text": "Is there a couch in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 982,
+   "image": "COCO_val2014_000000197219.jpg",
+   "text": "Is there a backpack in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 988,
+   "image": "COCO_val2014_000000460931.jpg",
+   "text": "Is there a cup in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1029,
+   "image": "COCO_val2014_000000153300.jpg",
+   "text": "Is there a bowl in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1080,
+   "image": "COCO_val2014_000000227204.jpg",
+   "text": "Is there an oven in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1093,
+   "image": "COCO_val2014_000000199959.jpg",
+   "text": "Is there a backpack in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1203,
+   "image": "COCO_val2014_000000396338.jpg",
+   "text": "Is there a truck in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1224,
+   "image": "COCO_val2014_000000377879.jpg",
+   "text": "Is there a book in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1260,
+   "image": "COCO_val2014_000000295377.jpg",
+   "text": "Is there a snowboard in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1328,
+   "image": "COCO_val2014_000000287035.jpg",
+   "text": "Is there a person in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1393,
+   "image": "COCO_val2014_000000316237.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1488,
+   "image": "COCO_val2014_000000377352.jpg",
+   "text": "Is there a bus in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1532,
+   "image": "COCO_val2014_000000070813.jpg",
+   "text": "Is there a person in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1563,
+   "image": "COCO_val2014_000000408757.jpg",
+   "text": "Is there a kite in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1577,
+   "image": "COCO_val2014_000000204100.jpg",
+   "text": "Is there a bowl in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1729,
+   "image": "COCO_val2014_000000311759.jpg",
+   "text": "Is there a backpack in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1781,
+   "image": "COCO_val2014_000000245448.jpg",
+   "text": "Is there a motorcycle in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1859,
+   "image": "COCO_val2014_000000093948.jpg",
+   "text": "Is there a laptop in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1917,
+   "image": "COCO_val2014_000000196462.jpg",
+   "text": "Is there a fork in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 1992,
+   "image": "COCO_val2014_000000543393.jpg",
+   "text": "Is there a traffic light in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2002,
+   "image": "COCO_val2014_000000308907.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2021,
+   "image": "COCO_val2014_000000500680.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2052,
+   "image": "COCO_val2014_000000348469.jpg",
+   "text": "Is there a sports ball in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2080,
+   "image": "COCO_val2014_000000445200.jpg",
+   "text": "Is there a fork in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2167,
+   "image": "COCO_val2014_000000252135.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2174,
+   "image": "COCO_val2014_000000501652.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2199,
+   "image": "COCO_val2014_000000470699.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2210,
+   "image": "COCO_val2014_000000545353.jpg",
+   "text": "Is there a cup in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2267,
+   "image": "COCO_val2014_000000235541.jpg",
+   "text": "Is there a tie in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2324,
+   "image": "COCO_val2014_000000243158.jpg",
+   "text": "Is there a potted plant in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2441,
+   "image": "COCO_val2014_000000267684.jpg",
+   "text": "Is there a skis in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2443,
+   "image": "COCO_val2014_000000238029.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2454,
+   "image": "COCO_val2014_000000294475.jpg",
+   "text": "Is there a laptop in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2496,
+   "image": "COCO_val2014_000000170077.jpg",
+   "text": "Is there a backpack in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2562,
+   "image": "COCO_val2014_000000478736.jpg",
+   "text": "Is there a fire hydrant in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2571,
+   "image": "COCO_val2014_000000052689.jpg",
+   "text": "Is there a bench in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2618,
+   "image": "COCO_val2014_000000222118.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2625,
+   "image": "COCO_val2014_000000514292.jpg",
+   "text": "Is there a teddy bear in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2787,
+   "image": "COCO_val2014_000000465346.jpg",
+   "text": "Is there a sandwich in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2793,
+   "image": "COCO_val2014_000000514248.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2948,
+   "image": "COCO_val2014_000000401398.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2953,
+   "image": "COCO_val2014_000000323752.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2957,
+   "image": "COCO_val2014_000000323752.jpg",
+   "text": "Is there a tennis racket in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "adversarial",
+   "question_id": 2998,
+   "image": "COCO_val2014_000000277289.jpg",
+   "text": "Is there a cup in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 132,
+   "image": "COCO_val2014_000000075591.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 230,
+   "image": "COCO_val2014_000000031773.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 272,
+   "image": "COCO_val2014_000000205729.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 293,
+   "image": "COCO_val2014_000000012333.jpg",
+   "text": "Is there a horse in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 327,
+   "image": "COCO_val2014_000000236865.jpg",
+   "text": "Is there an orange in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 413,
+   "image": "COCO_val2014_000000239347.jpg",
+   "text": "Is there a tie in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 568,
+   "image": "COCO_val2014_000000227227.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 572,
+   "image": "COCO_val2014_000000397705.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 586,
+   "image": "COCO_val2014_000000257327.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 667,
+   "image": "COCO_val2014_000000237767.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 669,
+   "image": "COCO_val2014_000000237767.jpg",
+   "text": "Is there a remote in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 701,
+   "image": "COCO_val2014_000000093946.jpg",
+   "text": "Is there a fork in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 859,
+   "image": "COCO_val2014_000000208028.jpg",
+   "text": "Is there a keyboard in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 866,
+   "image": "COCO_val2014_000000314992.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 872,
+   "image": "COCO_val2014_000000424642.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 899,
+   "image": "COCO_val2014_000000354398.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 900,
+   "image": "COCO_val2014_000000354398.jpg",
+   "text": "Is there a cup in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 940,
+   "image": "COCO_val2014_000000280734.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 953,
+   "image": "COCO_val2014_000000379162.jpg",
+   "text": "Is there a bottle in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1003,
+   "image": "COCO_val2014_000000189694.jpg",
+   "text": "Is there a sink in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1012,
+   "image": "COCO_val2014_000000273450.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1078,
+   "image": "COCO_val2014_000000227204.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1086,
+   "image": "COCO_val2014_000000124629.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1093,
+   "image": "COCO_val2014_000000199959.jpg",
+   "text": "Is there a backpack in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1098,
+   "image": "COCO_val2014_000000199959.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1105,
+   "image": "COCO_val2014_000000040361.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1139,
+   "image": "COCO_val2014_000000246145.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1185,
+   "image": "COCO_val2014_000000175437.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1290,
+   "image": "COCO_val2014_000000201148.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1294,
+   "image": "COCO_val2014_000000307166.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1330,
+   "image": "COCO_val2014_000000287035.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1455,
+   "image": "COCO_val2014_000000018918.jpg",
+   "text": "Is there a bowl in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1484,
+   "image": "COCO_val2014_000000377352.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1495,
+   "image": "COCO_val2014_000000554328.jpg",
+   "text": "Is there a baseball glove in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1517,
+   "image": "COCO_val2014_000000463640.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1555,
+   "image": "COCO_val2014_000000441156.jpg",
+   "text": "Is there a backpack in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1557,
+   "image": "COCO_val2014_000000441156.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1622,
+   "image": "COCO_val2014_000000397665.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1636,
+   "image": "COCO_val2014_000000499105.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1644,
+   "image": "COCO_val2014_000000259755.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1756,
+   "image": "COCO_val2014_000000372009.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1857,
+   "image": "COCO_val2014_000000093948.jpg",
+   "text": "Is there a mouse in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 1880,
+   "image": "COCO_val2014_000000495311.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 1893,
+   "image": "COCO_val2014_000000515820.jpg",
+   "text": "Is there a clock in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2046,
+   "image": "COCO_val2014_000000560064.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 2088,
+   "image": "COCO_val2014_000000433574.jpg",
+   "text": "Is there a bottle in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 2187,
+   "image": "COCO_val2014_000000332908.jpg",
+   "text": "Is there a bottle in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2208,
+   "image": "COCO_val2014_000000023084.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 2281,
+   "image": "COCO_val2014_000000006033.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2300,
+   "image": "COCO_val2014_000000298633.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 2324,
+   "image": "COCO_val2014_000000243158.jpg",
+   "text": "Is there a person in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 2392,
+   "image": "COCO_val2014_000000084410.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 2396,
+   "image": "COCO_val2014_000000288576.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 2495,
+   "image": "COCO_val2014_000000170077.jpg",
+   "text": "Is there a handbag in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2601,
+   "image": "COCO_val2014_000000521643.jpg",
+   "text": "Is there a bottle in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2603,
+   "image": "COCO_val2014_000000521643.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2621,
+   "image": "COCO_val2014_000000222118.jpg",
+   "text": "Is there a handbag in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2634,
+   "image": "COCO_val2014_000000117527.jpg",
+   "text": "Is there a bottle in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 2655,
+   "image": "COCO_val2014_000000283168.jpg",
+   "text": "Is there a sandwich in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2686,
+   "image": "COCO_val2014_000000191964.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 2745,
+   "image": "COCO_val2014_000000233426.jpg",
+   "text": "Is there a potted plant in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2799,
+   "image": "COCO_val2014_000000355776.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2806,
+   "image": "COCO_val2014_000000575355.jpg",
+   "text": "Is there a car in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 2819,
+   "image": "COCO_val2014_000000559547.jpg",
+   "text": "Is there a sports ball in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2875,
+   "image": "COCO_val2014_000000008749.jpg",
+   "text": "Is there a pizza in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "popular",
+   "question_id": 2942,
+   "image": "COCO_val2014_000000468997.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "no"
+  },
+  {
+   "split": "popular",
+   "question_id": 2987,
+   "image": "COCO_val2014_000000121959.jpg",
+   "text": "Is there a handbag in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 27,
+   "image": "COCO_val2014_000000458338.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 103,
+   "image": "COCO_val2014_000000131115.jpg",
+   "text": "Is there a baseball glove in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 109,
+   "image": "COCO_val2014_000000157084.jpg",
+   "text": "Is there a sink in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 123,
+   "image": "COCO_val2014_000000336872.jpg",
+   "text": "Is there a spoon in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 131,
+   "image": "COCO_val2014_000000075591.jpg",
+   "text": "Is there a book in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 178,
+   "image": "COCO_val2014_000000288639.jpg",
+   "text": "Is there a backpack in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 188,
+   "image": "COCO_val2014_000000063953.jpg",
+   "text": "Is there a skis in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 286,
+   "image": "COCO_val2014_000000329717.jpg",
+   "text": "Is there a bird in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 324,
+   "image": "COCO_val2014_000000538236.jpg",
+   "text": "Is there a traffic light in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 357,
+   "image": "COCO_val2014_000000192660.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 380,
+   "image": "COCO_val2014_000000456552.jpg",
+   "text": "Is there a sandwich in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 383,
+   "image": "COCO_val2014_000000456552.jpg",
+   "text": "Is there a skateboard in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 398,
+   "image": "COCO_val2014_000000021645.jpg",
+   "text": "Is there a cow in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 419,
+   "image": "COCO_val2014_000000007320.jpg",
+   "text": "Is there a remote in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 420,
+   "image": "COCO_val2014_000000007320.jpg",
+   "text": "Is there a kite in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 457,
+   "image": "COCO_val2014_000000406403.jpg",
+   "text": "Is there a snowboard in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 512,
+   "image": "COCO_val2014_000000175506.jpg",
+   "text": "Is there a hot dog in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 571,
+   "image": "COCO_val2014_000000397705.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 638,
+   "image": "COCO_val2014_000000387098.jpg",
+   "text": "Is there a sports ball in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 653,
+   "image": "COCO_val2014_000000414516.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 788,
+   "image": "COCO_val2014_000000007795.jpg",
+   "text": "Is there a train in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 815,
+   "image": "COCO_val2014_000000183757.jpg",
+   "text": "Is there a cat in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 882,
+   "image": "COCO_val2014_000000467176.jpg",
+   "text": "Is there a zebra in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 895,
+   "image": "COCO_val2014_000000354398.jpg",
+   "text": "Is there a dog in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 903,
+   "image": "COCO_val2014_000000430052.jpg",
+   "text": "Is there a bird in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 915,
+   "image": "COCO_val2014_000000539251.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 934,
+   "image": "COCO_val2014_000000327771.jpg",
+   "text": "Is there an apple in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 953,
+   "image": "COCO_val2014_000000379162.jpg",
+   "text": "Is there a bottle in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 1003,
+   "image": "COCO_val2014_000000189694.jpg",
+   "text": "Is there a sink in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 1084,
+   "image": "COCO_val2014_000000124629.jpg",
+   "text": "Is there a surfboard in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 1127,
+   "image": "COCO_val2014_000000011241.jpg",
+   "text": "Is there a sandwich in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 1139,
+   "image": "COCO_val2014_000000246145.jpg",
+   "text": "Is there a dining table in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 1140,
+   "image": "COCO_val2014_000000246145.jpg",
+   "text": "Is there a hot dog in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 1202,
+   "image": "COCO_val2014_000000396338.jpg",
+   "text": "Is there a cat in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 1380,
+   "image": "COCO_val2014_000000037900.jpg",
+   "text": "Is there a vase in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 1394,
+   "image": "COCO_val2014_000000316237.jpg",
+   "text": "Is there a chair in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 1410,
+   "image": "COCO_val2014_000000511341.jpg",
+   "text": "Is there a sports ball in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 1472,
+   "image": "COCO_val2014_000000236370.jpg",
+   "text": "Is there a stop sign in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 1482,
+   "image": "COCO_val2014_000000463542.jpg",
+   "text": "Is there a microwave in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 1552,
+   "image": "COCO_val2014_000000015338.jpg",
+   "text": "Is there a remote in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 1558,
+   "image": "COCO_val2014_000000441156.jpg",
+   "text": "Is there a tennis racket in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 1719,
+   "image": "COCO_val2014_000000354976.jpg",
+   "text": "Is there a clock in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 1729,
+   "image": "COCO_val2014_000000311759.jpg",
+   "text": "Is there a backpack in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 1732,
+   "image": "COCO_val2014_000000311759.jpg",
+   "text": "Is there a traffic light in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 1839,
+   "image": "COCO_val2014_000000333756.jpg",
+   "text": "Is there a sports ball in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 1882,
+   "image": "COCO_val2014_000000495311.jpg",
+   "text": "Is there a cake in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 2069,
+   "image": "COCO_val2014_000000076416.jpg",
+   "text": "Is there a cell phone in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2198,
+   "image": "COCO_val2014_000000470699.jpg",
+   "text": "Is there an orange in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 2233,
+   "image": "COCO_val2014_000000355256.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2262,
+   "image": "COCO_val2014_000000549390.jpg",
+   "text": "Is there an oven in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 2299,
+   "image": "COCO_val2014_000000298633.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2366,
+   "image": "COCO_val2014_000000337502.jpg",
+   "text": "Is there a motorcycle in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 2413,
+   "image": "COCO_val2014_000000573796.jpg",
+   "text": "Is there a knife in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2419,
+   "image": "COCO_val2014_000000154846.jpg",
+   "text": "Is there a pizza in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2465,
+   "image": "COCO_val2014_000000447787.jpg",
+   "text": "Is there a bottle in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2474,
+   "image": "COCO_val2014_000000388237.jpg",
+   "text": "Is there a fork in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 2534,
+   "image": "COCO_val2014_000000200739.jpg",
+   "text": "Is there a refrigerator in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 2576,
+   "image": "COCO_val2014_000000516601.jpg",
+   "text": "Is there a vase in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 2619,
+   "image": "COCO_val2014_000000222118.jpg",
+   "text": "Is there a suitcase in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2661,
+   "image": "COCO_val2014_000000405205.jpg",
+   "text": "Is there a person in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2710,
+   "image": "COCO_val2014_000000505933.jpg",
+   "text": "Is there a frisbee in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 2771,
+   "image": "COCO_val2014_000000092624.jpg",
+   "text": "Is there a zebra in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2859,
+   "image": "COCO_val2014_000000560744.jpg",
+   "text": "Is there a spoon in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2873,
+   "image": "COCO_val2014_000000434179.jpg",
+   "text": "Is there a cup in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2886,
+   "image": "COCO_val2014_000000069863.jpg",
+   "text": "Is there a sports ball in the image?",
+   "label": "no"
+  },
+  {
+   "split": "random",
+   "question_id": 2933,
+   "image": "COCO_val2014_000000533201.jpg",
+   "text": "Is there an airplane in the image?",
+   "label": "yes"
+  },
+  {
+   "split": "random",
+   "question_id": 2990,
+   "image": "COCO_val2014_000000361430.jpg",
+   "text": "Is there a motorcycle in the image?",
+   "label": "no"
+  }
+ ]
+}
