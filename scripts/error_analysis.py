@@ -1,20 +1,3 @@
-"""Error analysis for one setting (VLM predictions + OWL-ViT evidence + threshold).
-
-Prints: error counts, hallucination rate by question type, and a small-object breakdown.
-Writes results/errors_<tag>.csv with every interesting case (to pick paper examples from).
-
-Case types:
-  false_yes      VLM said yes, object absent, verifier did NOT catch it
-  fixed_yes      VLM said yes, object absent, verifier turned it into abstain
-  missed_object  VLM said no, object present (missing-object error)
-  lost_correct   VLM said yes correctly, verifier wrongly turned it into abstain
-
-Object size = area fraction of the best-scoring OWL-ViT box (a proxy for object size,
-not ground truth).
-
-Usage: python scripts/error_analysis.py --pred predictions/qwen_blur.jsonl \
-           --evidence evidence/blur.jsonl --thr 0.1 --tag qwen_blur
-"""
 import argparse, csv, json, os
 from collections import defaultdict
 from score import parse_answer, MANIFEST

@@ -1,10 +1,4 @@
-"""Apply the region-evidence verifier to VLM predictions and sweep thresholds.
 
-Rule: if the VLM says "yes" but evidence score < threshold -> answer becomes "abstain".
-Usage:
-  python scripts/apply_verifier.py --pred predictions/qwen_blur.jsonl \
-      --evidence evidence/blur.jsonl --thr 0.05 0.1 0.15 0.2 0.3 [--save 0.1 --out verified.jsonl]
-"""
 import argparse, json, sys
 from score import parse_answer, metrics, MANIFEST
 

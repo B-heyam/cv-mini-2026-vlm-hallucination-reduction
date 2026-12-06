@@ -1,12 +1,4 @@
-"""Baseline verifier evidence: whole-image CLIP similarity (no regions).
 
-For each question, score = cosine similarity between the whole image and the text
-"a photo of a <object>". Output has the same format as compute_evidence.py, so
-scripts/apply_verifier.py works on it unchanged (use thresholds in the CLIP range,
-roughly 0.15-0.30).
-
-Usage: python scripts/compute_clip_evidence.py --img_dir data/raw/images --out evidence_clip/clean.jsonl
-"""
 import argparse, json, os
 import torch
 from PIL import Image

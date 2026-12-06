@@ -1,11 +1,3 @@
-"""Compute image-region evidence for each POPE question with OWL-ViT.
-
-For each question, the object is queried as "a photo of a <object>". Evidence score =
-max detection confidence over image regions. We also save the box of the best region
-(normalised cx, cy, w, h) and its area fraction (for small-object analysis).
-
-Usage: python scripts/compute_evidence.py --img_dir data/raw/images --out evidence/clean.jsonl
-"""
 import argparse, json, os, re
 import torch
 from PIL import Image
