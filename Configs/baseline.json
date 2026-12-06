@@ -1,0 +1,40 @@
+{
+  "dataset": {
+    "name": "POPE (COCO val2014 images)",
+    "source": "https://github.com/AoiDragon/POPE",
+    "manifest": "data/manifest/pope_200_manifest.json",
+    "seed": 42,
+    "sampling": "balanced yes/no within each question type; random 34 yes/33 no, popular 33 yes/34 no, adversarial 33 yes/33 no"
+  },
+  "vlms": [
+    {
+      "name": "qwen2-vl-2b",
+      "hf_id": "Qwen/Qwen2-VL-2B-Instruct",
+      "script": "scripts/run_baseline_vlm.py",
+      "prompt": "<question> Answer with yes or no.",
+      "decoding": {"do_sample": false, "max_new_tokens": 10},
+      "dtype": "float16",
+      "image_pixels": {"min": 200704, "max": 501760}
+    },
+    {
+      "name": "smolvlm-256m",
+      "hf_id": "HuggingFaceTB/SmolVLM-256M-Instruct",
+      "script": "scripts/run_baseline_smolvlm.py",
+      "prompt": "<question> Answer with yes or no.",
+      "decoding": {"do_sample": false, "max_new_tokens": 10},
+      "dtype": "float32"
+    }
+  ],
+  "image_conditions": {
+    "clean": "data/raw/images",
+    "blur": "Gaussian blur, radius 4 (data/degraded/blur)",
+    "lowres": "downscale to 1/8 then bicubic upscale (data/degraded/lowres)"
+  },
+  "answer_parsing": "first yes/no word in the reply; anything else counts as abstain (scripts/score.py)",
+  "metrics": {
+    "hallucination_rate": "false yes / all ground-truth no questions",
+    "precision": "TP / (TP + FP)",
+    "recall": "TP / all ground-truth yes questions (abstain counts as a miss)",
+    "coverage": "share of questions answered (not abstained)"
+  }
+}
