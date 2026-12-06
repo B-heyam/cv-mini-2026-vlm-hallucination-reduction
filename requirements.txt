@@ -1,0 +1,7 @@
+# Unpinned. Before submitting, pin the versions you actually ran with:
+#   pip freeze | grep -iE "^(torch|transformers|accelerate|pillow|matplotlib)=="
+torch
+transformers
+accelerate
+pillow
+matplotlib
