@@ -1,0 +1,29 @@
+{
+  "method": "verify a VLM 'yes' with image evidence; abstain if the evidence is below a threshold",
+  "rule": "if VLM answer == yes and evidence_score < threshold: answer = abstain",
+  "region_verifier": {
+    "name": "OWL-ViT region evidence (proposed)",
+    "hf_id": "google/owlvit-base-patch32",
+    "script": "scripts/compute_evidence.py",
+    "query": "a photo of a <object>",
+    "evidence_score": "max sigmoid detection confidence over image regions",
+    "saved": "best-region box and its area fraction",
+    "thresholds": [0.05, 0.08, 0.10, 0.12, 0.15, 0.20, 0.25, 0.30],
+    "evidence_dir": "evidence"
+  },
+  "similarity_only_baseline": {
+    "name": "CLIP whole-image similarity (baseline)",
+    "hf_id": "openai/clip-vit-base-patch32",
+    "script": "scripts/compute_clip_evidence.py",
+    "query": "a photo of a <object>",
+    "evidence_score": "cosine similarity between whole image and text",
+    "thresholds": [0.16, 0.18, 0.20, 0.22, 0.24, 0.26],
+    "evidence_dir": "evidence_clip"
+  },
+  "ablations": {
+    "evidence_threshold": "sweep above, per verifier",
+    "image_degradation": ["clean", "blur", "lowres"]
+  },
+  "apply_script": "scripts/apply_verifier.py",
+  "results_script": "scripts/make_results_table.py"
+}

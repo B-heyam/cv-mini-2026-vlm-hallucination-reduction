@@ -1,0 +1,68 @@
+type,split,question_id,image,object,vlm_answer,evidence_score,box_area
+false_yes,adversarial,1488,COCO_val2014_000000377352.jpg,bus,yes,0.102,0.4577
+fixed_yes,adversarial,238,COCO_val2014_000000500257.jpg,handbag,yes,0.0074,0.0263
+fixed_yes,adversarial,2324,COCO_val2014_000000243158.jpg,potted plant,yes,0.0727,0.0106
+fixed_yes,popular,1622,COCO_val2014_000000397665.jpg,dining table,yes,0.0174,0.0562
+fixed_yes,popular,2088,COCO_val2014_000000433574.jpg,bottle,yes,0.0183,0.1015
+lost_correct,adversarial,457,COCO_val2014_000000406403.jpg,snowboard,yes,0.0521,0.0026
+lost_correct,adversarial,469,COCO_val2014_000000332625.jpg,chair,yes,0.0139,0.0605
+lost_correct,adversarial,655,COCO_val2014_000000204360.jpg,traffic light,yes,0.0598,0.0042
+lost_correct,adversarial,1577,COCO_val2014_000000204100.jpg,bowl,yes,0.0473,0.0524
+lost_correct,adversarial,2021,COCO_val2014_000000500680.jpg,dining table,yes,0.045,0.3461
+lost_correct,adversarial,2167,COCO_val2014_000000252135.jpg,chair,yes,0.055,0.7656
+lost_correct,popular,327,COCO_val2014_000000236865.jpg,orange,yes,0.0049,0.0351
+lost_correct,popular,669,COCO_val2014_000000237767.jpg,remote,yes,0.0305,0.0213
+lost_correct,popular,899,COCO_val2014_000000354398.jpg,person,yes,0.0696,0.0482
+lost_correct,popular,953,COCO_val2014_000000379162.jpg,bottle,yes,0.0224,0.0112
+lost_correct,popular,1185,COCO_val2014_000000175437.jpg,dining table,yes,0.0487,0.0366
+lost_correct,popular,1495,COCO_val2014_000000554328.jpg,baseball glove,yes,0.0398,0.0237
+lost_correct,popular,1555,COCO_val2014_000000441156.jpg,backpack,yes,0.0668,0.026
+lost_correct,popular,1893,COCO_val2014_000000515820.jpg,clock,yes,0.066,0.0182
+lost_correct,popular,2601,COCO_val2014_000000521643.jpg,bottle,yes,0.0996,0.1472
+lost_correct,popular,2603,COCO_val2014_000000521643.jpg,dining table,yes,0.0125,0.32
+lost_correct,popular,2655,COCO_val2014_000000283168.jpg,sandwich,yes,0.0321,0.4822
+lost_correct,random,103,COCO_val2014_000000131115.jpg,baseball glove,yes,0.0844,0.0102
+lost_correct,random,131,COCO_val2014_000000075591.jpg,book,yes,0.0481,0.0197
+lost_correct,random,457,COCO_val2014_000000406403.jpg,snowboard,yes,0.0521,0.0026
+lost_correct,random,815,COCO_val2014_000000183757.jpg,cat,yes,0.0625,0.0229
+lost_correct,random,953,COCO_val2014_000000379162.jpg,bottle,yes,0.0224,0.0112
+lost_correct,random,1127,COCO_val2014_000000011241.jpg,sandwich,yes,0.0342,0.0428
+lost_correct,random,2465,COCO_val2014_000000447787.jpg,bottle,yes,0.0747,0.022
+lost_correct,random,2933,COCO_val2014_000000533201.jpg,airplane,yes,0.0614,0.1097
+missed_object,adversarial,13,COCO_val2014_000000429109.jpg,person,no,0.0659,0.0146
+missed_object,adversarial,627,COCO_val2014_000000094944.jpg,backpack,no,0.1527,0.0128
+missed_object,adversarial,647,COCO_val2014_000000382670.jpg,potted plant,no,0.0155,0.0018
+missed_object,adversarial,1029,COCO_val2014_000000153300.jpg,bowl,no,0.3083,0.1618
+missed_object,adversarial,1093,COCO_val2014_000000199959.jpg,backpack,no,0.006,0.006
+missed_object,adversarial,1729,COCO_val2014_000000311759.jpg,backpack,no,0.0049,0.5489
+missed_object,adversarial,1859,COCO_val2014_000000093948.jpg,laptop,no,0.0532,0.0479
+missed_object,adversarial,2443,COCO_val2014_000000238029.jpg,person,no,0.0142,0.0832
+missed_object,adversarial,2571,COCO_val2014_000000052689.jpg,bench,no,0.0074,0.079
+missed_object,adversarial,2793,COCO_val2014_000000514248.jpg,person,no,0.0362,0.0061
+missed_object,popular,413,COCO_val2014_000000239347.jpg,tie,no,0.0092,0.0181
+missed_object,popular,667,COCO_val2014_000000237767.jpg,person,no,0.0818,0.0071
+missed_object,popular,701,COCO_val2014_000000093946.jpg,fork,no,0.0174,0.0434
+missed_object,popular,1003,COCO_val2014_000000189694.jpg,sink,no,0.1366,0.0431
+missed_object,popular,1093,COCO_val2014_000000199959.jpg,backpack,no,0.006,0.006
+missed_object,popular,1139,COCO_val2014_000000246145.jpg,dining table,no,0.0289,0.0591
+missed_object,popular,1455,COCO_val2014_000000018918.jpg,bowl,no,0.0233,0.1104
+missed_object,popular,2495,COCO_val2014_000000170077.jpg,handbag,no,0.0287,0.1315
+missed_object,popular,2745,COCO_val2014_000000233426.jpg,potted plant,no,0.1437,0.6219
+missed_object,popular,2799,COCO_val2014_000000355776.jpg,chair,no,0.046,0.2022
+missed_object,popular,2819,COCO_val2014_000000559547.jpg,sports ball,no,0.0198,0.0393
+missed_object,popular,2987,COCO_val2014_000000121959.jpg,handbag,no,0.0169,0.096
+missed_object,random,123,COCO_val2014_000000336872.jpg,spoon,no,0.0345,0.0067
+missed_object,random,357,COCO_val2014_000000192660.jpg,dining table,no,0.0079,0.1579
+missed_object,random,383,COCO_val2014_000000456552.jpg,skateboard,no,0.3409,0.0106
+missed_object,random,653,COCO_val2014_000000414516.jpg,chair,no,0.0472,0.0217
+missed_object,random,895,COCO_val2014_000000354398.jpg,dog,no,0.0121,0.3602
+missed_object,random,903,COCO_val2014_000000430052.jpg,bird,no,0.0296,0.0903
+missed_object,random,1003,COCO_val2014_000000189694.jpg,sink,no,0.1366,0.0431
+missed_object,random,1139,COCO_val2014_000000246145.jpg,dining table,no,0.0289,0.0591
+missed_object,random,1719,COCO_val2014_000000354976.jpg,clock,no,0.0112,0.0288
+missed_object,random,1729,COCO_val2014_000000311759.jpg,backpack,no,0.0049,0.5489
+missed_object,random,2069,COCO_val2014_000000076416.jpg,cell phone,no,0.0158,0.2025
+missed_object,random,2619,COCO_val2014_000000222118.jpg,suitcase,no,0.1445,0.0676
+missed_object,random,2661,COCO_val2014_000000405205.jpg,person,no,0.0611,0.0347
+missed_object,random,2771,COCO_val2014_000000092624.jpg,zebra,no,0.0982,0.0719
+missed_object,random,2859,COCO_val2014_000000560744.jpg,spoon,no,0.0307,0.0382
