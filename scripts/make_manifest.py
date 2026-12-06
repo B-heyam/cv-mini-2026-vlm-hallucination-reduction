@@ -1,5 +1,5 @@
 """Sample a balanced 200-item POPE subset (fixed seed) and write a manifest."""
-import json, random
+import json, os, random
 
 SEED = 42
 RAW = "data/raw/coco_pope_{}.json"
@@ -19,6 +19,7 @@ for split, n_yes, n_no in PLAN:
         for r in rng.sample(pool, n):
             items.append({"split": split, **r})
 
+os.makedirs("data/manifest", exist_ok=True)
 items.sort(key=lambda r: (r["split"], r["question_id"]))
 manifest = {"seed": SEED, "n_items": len(items), "plan": PLAN, "items": items}
 with open("data/manifest/pope_200_manifest.json", "w") as f:
